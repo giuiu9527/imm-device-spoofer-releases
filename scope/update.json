@@ -1,7 +1,7 @@
 {
-  "version": "scope-1.0.15",
-  "versionCode": 10015,
-  "notes": "移除隐藏 VPN 功能，恢复到之前的网络行为",
-  "apk": "https://github.com/giuiu9527/imm-device-spoofer-releases/releases/download/scope-v1.0.15/DeviceSpoofer-Scope-v1.0.15.apk",
-  "sha256": "c4a816b96057274cd469daa6b7d5779aa2d60d493a371c516aeb0971b13fb3b7"
+  "version": "scope-1.0.16",
+  "versionCode": 10016,
+  "notes": "修复：服务器同步「生成机型」配置时丢失标识种子，导致换机后机器码不一致",
+  "apk": "https://github.com/giuiu9527/imm-device-spoofer-releases/releases/download/scope-v1.0.16/DeviceSpoofer-Scope-v1.0.16.apk",
+  "sha256": "524fe6159e7821cf021ad47168b03457263e1c34fc129c487203cd6ee992267c"
 }
