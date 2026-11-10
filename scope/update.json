@@ -1,7 +1,7 @@
 {
-  "version": "scope-1.0.16",
-  "versionCode": 10016,
-  "notes": "修复：服务器同步「生成机型」配置时丢失标识种子，导致换机后机器码不一致",
-  "apk": "https://github.com/giuiu9527/imm-device-spoofer-releases/releases/download/scope-v1.0.16/DeviceSpoofer-Scope-v1.0.16.apk",
-  "sha256": "524fe6159e7821cf021ad47168b03457263e1c34fc129c487203cd6ee992267c"
+  "version": "scope-1.0.17",
+  "versionCode": 10017,
+  "notes": "新界面；配置列表可一键复制全部名称；启动右侧新增「设为激活」；新增强制更新（低于最低版本时拦截并暂停伪装）；同步配置携带标识种子",
+  "apk": "https://github.com/giuiu9527/imm-device-spoofer-releases/releases/download/scope-v1.0.17/DeviceSpoofer-Scope-v1.0.17.apk",
+  "sha256": "1cbdddb20541275133b9987a98bac52fd7e755a16029b625e79f839fc4e75f85"
 }
