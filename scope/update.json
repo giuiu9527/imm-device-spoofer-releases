@@ -1,7 +1,7 @@
 {
-  "version": "scope-1.0.17",
-  "versionCode": 10017,
-  "notes": "新界面；配置列表可一键复制全部名称；启动右侧新增「设为激活」；新增强制更新（低于最低版本时拦截并暂停伪装）；同步配置携带标识种子",
-  "apk": "https://github.com/giuiu9527/imm-device-spoofer-releases/releases/download/scope-v1.0.17/DeviceSpoofer-Scope-v1.0.17.apk",
-  "sha256": "1cbdddb20541275133b9987a98bac52fd7e755a16029b625e79f839fc4e75f85"
+  "version": "scope-1.0.18",
+  "versionCode": 10018,
+  "notes": "复制按钮改到每个配置名称右侧，只复制该配置的名称",
+  "apk": "https://github.com/giuiu9527/imm-device-spoofer-releases/releases/download/scope-v1.0.18/DeviceSpoofer-Scope-v1.0.18.apk",
+  "sha256": "29e0e4ddf0d67fc9afaac680971a5a6b9b0417c991f20ad22a17e02db4967e2a"
 }
