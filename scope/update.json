@@ -1,7 +1,7 @@
 {
-  "version": "scope-1.0.18",
-  "versionCode": 10018,
-  "notes": "复制按钮改到每个配置名称右侧，只复制该配置的名称",
-  "apk": "https://github.com/giuiu9527/imm-device-spoofer-releases/releases/download/scope-v1.0.18/DeviceSpoofer-Scope-v1.0.18.apk",
-  "sha256": "29e0e4ddf0d67fc9afaac680971a5a6b9b0417c991f20ad22a17e02db4967e2a"
+  "version": "scope-1.0.19",
+  "versionCode": 10019,
+  "notes": "配置列表新增可双击编辑的备注，支持随配置同步到服务器",
+  "apk": "https://github.com/giuiu9527/imm-device-spoofer-releases/releases/download/scope-v1.0.19/DeviceSpoofer-Scope-v1.0.19.apk",
+  "sha256": "d78f5038299e11ac31e9473341cc94b733e17d5273f3fa063d6d452b44b583f8"
 }
